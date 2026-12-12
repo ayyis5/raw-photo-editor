@@ -1,0 +1,8 @@
+numpy>=1.26
+rawpy>=0.24
+opencv-python-headless>=4.9
+Pillow>=10
+psutil>=5.9
+tqdm>=4.66
+pytest>=8
+tifffile>=2023.7.10
